@@ -14,7 +14,9 @@ interface SourceSchool {
   year_span?: string;
   has_grade_1?: boolean;
   gender?: 'Girls' | 'Mixed' | string;
+  verified_location?: { lat: number; lng: number; source: string };
   medium: Medium[] | string;
+  is_approximate?: boolean;
   source?: string;
 }
 
@@ -23,6 +25,7 @@ interface GeocodedSchool extends SourceSchool {
   type: SchoolType;
   lat: number;
   lng: number;
+  isApproximate?: boolean;
 }
 
 interface GeocodeFailure {
@@ -130,8 +133,10 @@ for (const [index, entry] of source.entries()) {
     const zoneLabel = entry.education_division || entry.zone;
     const zoneQuery = `${zoneLabel}, Batticaloa, Sri Lanka`;
     const zoneCacheKey = `${zoneLabel}|${entry.zone}`;
-    let zoneCoordinate = zoneCoordinates.get(zoneCacheKey);
-    if (zoneCoordinate === undefined) {
+    let zoneCoordinate = entry.verified_location
+      ? { lat: entry.verified_location.lat, lng: entry.verified_location.lng }
+      : zoneCoordinates.get(zoneCacheKey);
+    if (!entry.verified_location && zoneCoordinate === undefined) {
       let zoneResult = await geocode(zoneQuery);
       if (!zoneResult && entry.education_division && entry.zone) {
         await sleep(REQUEST_DELAY_MS);
@@ -153,19 +158,22 @@ for (const [index, entry] of source.entries()) {
       await writeProgress();
       continue;
     }
-    await sleep(REQUEST_DELAY_MS);
-    let result = await geocode(query);
-    if (!result) {
+    let result: NominatimResult | null = null;
+    if (!entry.verified_location) {
       await sleep(REQUEST_DELAY_MS);
-      result = await geocode(`${entry.name}, ${cleanAddress(entry.address)}`);
+      result = await geocode(query);
+      if (!result) {
+        await sleep(REQUEST_DELAY_MS);
+        result = await geocode(`${entry.name}, ${cleanAddress(entry.address)}`);
+      }
+      if (!result) {
+        await sleep(REQUEST_DELAY_MS);
+        result = await geocode(`${entry.name}, ${entry.zone}, Batticaloa, Sri Lanka`);
+      }
     }
-    if (!result) {
-      await sleep(REQUEST_DELAY_MS);
-      result = await geocode(`${entry.name}, ${entry.zone}, Batticaloa, Sri Lanka`);
-    }
-    const lat = result ? Number(result.lat) : NaN;
-    const lng = result ? Number(result.lon) : NaN;
-    if (!result || !Number.isFinite(lat) || !Number.isFinite(lng)) {
+    const lat = entry.verified_location?.lat ?? (result ? Number(result.lat) : NaN);
+    const lng = entry.verified_location?.lng ?? (result ? Number(result.lon) : NaN);
+    if ((!result && !entry.verified_location) || !Number.isFinite(lat) || !Number.isFinite(lng)) {
       failures.push({ name: entry.name, address: entry.address, query, reason: 'no match found', zoneCoordinate });
       console.warn(`No Nominatim match: ${entry.name}`);
       await writeProgress();
@@ -190,7 +198,7 @@ for (const [index, entry] of source.entries()) {
     }
 
     const zoneDistance = distanceKm(zoneCoordinate, { lat, lng });
-    if (zoneDistance > 8) {
+    if (!entry.verified_location && zoneDistance > 8) {
       failures.push({
         name: entry.name,
         address: entry.address,
@@ -235,6 +243,7 @@ for (const [index, entry] of source.entries()) {
       lat,
       lng,
       medium: normalizeMedium(entry.medium),
+      isApproximate: entry.verified_location ? false : entry.is_approximate,
     } as GeocodedSchool;
     schools.push(geocodedSchool);
     if (entry.source?.toLowerCase().includes('needs independent verification')) {

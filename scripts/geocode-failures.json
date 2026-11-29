@@ -2714,5 +2714,11 @@
     "address": "Chapel Street, Puliyanthivu, Batticaloa",
     "query": "VINCENT GIRLS' HIGH SCHOOL, Chapel Street, Puliyanthivu, Batticaloa",
     "reason": "request failed"
+  },
+  {
+    "name": "ALIGHAR CENTRAL COLLEGE",
+    "address": "Main Street, Eravur 03A",
+    "query": "Alighar Central College, Eravur, Batticaloa",
+    "reason": "added from official Batticaloa Central Zone directory and Google Maps"
   }
 ]

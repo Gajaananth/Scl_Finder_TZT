@@ -21,6 +21,7 @@ interface SourceSchool {
   year_span?: string;
   has_grade_1?: boolean;
   gender?: 'Girls' | 'Mixed' | string;
+  verified_location?: { lat: number; lng: number; source: string };
   medium: string;
   source?: string;
 }
@@ -88,6 +89,15 @@ async function main() {
   const sources: SourceSchool[] = JSON.parse(sourceRaw);
   const existing: School[] = JSON.parse(existingRaw);
 
+  for (const school of existing) {
+    const sourceEntry = sources.find((entry) => entry.name.toLowerCase() === school.name.toLowerCase());
+    if (sourceEntry?.verified_location) {
+      school.lat = sourceEntry.verified_location.lat;
+      school.lng = sourceEntry.verified_location.lng;
+      school.isApproximate = false;
+    }
+  }
+
   // Build a lookup from school name to its zone coordinate
   const zoneCoordMap = new Map<string, { lat: number; lng: number }>();
   for (const f of failures) {
@@ -153,7 +163,10 @@ async function main() {
       }
     }
 
-    const jittered = jitter(coord.lat, coord.lng, newSchools.length);
+    const verifiedLocation = sourceEntry.verified_location;
+    const location = verifiedLocation
+      ? { lat: verifiedLocation.lat, lng: verifiedLocation.lng }
+      : jitter(coord.lat, coord.lng, newSchools.length);
     const school: School = {
       id: `school-${String(nextId).padStart(3, '0')}`,
       name: f.name,
@@ -165,10 +178,10 @@ async function main() {
       gender: sourceEntry.gender,
       source: sourceEntry.source,
       type: inferType(f.name),
-      lat: jittered.lat,
-      lng: jittered.lng,
+      lat: location.lat,
+      lng: location.lng,
       medium: normalizeMedium(sourceEntry.medium),
-      isApproximate: true,
+      isApproximate: !verifiedLocation,
     };
     newSchools.push(school);
     existingNames.add(nameLower);
@@ -186,15 +199,15 @@ async function main() {
     allSchools.unshift({
       id: 'sch-001',
       name: "St. Cecilia's Girls' College",
-      address: "St. Anthony's Street, Puliyanthivu, Batticaloa, Sri Lanka",
+      address: 'PM6V+MVQ, Mahilady Rd, Batticaloa, Sri Lanka',
       zone: 'Batticaloa',
       yearSpan: 'Grade 1-13',
       hasGrade1: true,
       gender: 'Girls',
       source: 'official school reference',
       type: '1AB',
-      lat: 7.714102,
-      lng: 81.6962228,
+      lat: 7.71171,
+      lng: 81.6947487,
       medium: ['Tamil', 'English'],
       isApproximate: false,
     });

@@ -10,6 +10,11 @@
     "has_grade_1": true,
     "gender": "Mixed",
     "medium": "2.Tamil",
+    "verified_location": {
+      "lat": 7.7818275,
+      "lng": 81.6021304,
+      "source": "OpenStreetMap way 495994954"
+    },
     "source": "MoE Provincial Schools Census (Batticaloa, 2020)"
   },
   {
@@ -23,6 +28,11 @@
     "has_grade_1": true,
     "gender": "Mixed",
     "medium": "2.Tamil",
+    "verified_location": {
+      "lat": 7.773959,
+      "lng": 81.6002969,
+      "source": "OpenStreetMap way 483857339"
+    },
     "source": "MoE Provincial Schools Census (Batticaloa, 2020)"
   },
   {
@@ -36,6 +46,11 @@
     "has_grade_1": true,
     "gender": "Mixed",
     "medium": "2.Tamil",
+    "verified_location": {
+      "lat": 7.7924427,
+      "lng": 81.6014877,
+      "source": "OpenStreetMap way 483917608"
+    },
     "source": "MoE Provincial Schools Census (Batticaloa, 2020)"
   },
   {
@@ -49,6 +64,11 @@
     "has_grade_1": true,
     "gender": "Mixed",
     "medium": "2.Tamil",
+    "verified_location": {
+      "lat": 7.7701147,
+      "lng": 81.6185787,
+      "source": "OpenStreetMap way 483603253"
+    },
     "source": "MoE Provincial Schools Census (Batticaloa, 2020)"
   },
   {
@@ -62,6 +82,11 @@
     "has_grade_1": true,
     "gender": "Mixed",
     "medium": "2.Tamil",
+    "verified_location": {
+      "lat": 7.7564914,
+      "lng": 81.6324259,
+      "source": "OpenStreetMap way 483371159"
+    },
     "source": "MoE Provincial Schools Census (Batticaloa, 2020)"
   },
   {
@@ -75,6 +100,11 @@
     "has_grade_1": true,
     "gender": "Mixed",
     "medium": "2.Tamil",
+    "verified_location": {
+      "lat": 7.7651847,
+      "lng": 81.6284462,
+      "source": "OpenStreetMap way 483362031"
+    },
     "source": "MoE Provincial Schools Census (Batticaloa, 2020)"
   },
   {
@@ -88,6 +118,11 @@
     "has_grade_1": true,
     "gender": "Mixed",
     "medium": "2.Tamil",
+    "verified_location": {
+      "lat": 7.7773384,
+      "lng": 81.632075,
+      "source": "OpenStreetMap way 483158462"
+    },
     "source": "MoE Provincial Schools Census (Batticaloa, 2020)"
   },
   {
@@ -101,6 +136,11 @@
     "has_grade_1": true,
     "gender": "Mixed",
     "medium": "2.Tamil",
+    "verified_location": {
+      "lat": 7.7516132,
+      "lng": 81.6411119,
+      "source": "Google Maps place listing: St. Joseph's College, Thannamunai"
+    },
     "source": "MoE Provincial Schools Census (Batticaloa, 2020)"
   },
   {
@@ -114,6 +154,11 @@
     "has_grade_1": true,
     "gender": "Mixed",
     "medium": "2.Tamil",
+    "verified_location": {
+      "lat": 7.7973065,
+      "lng": 81.6080613,
+      "source": "Google Maps place listing: BT/BT/Thalawai Vigneswara Vidyalayam"
+    },
     "source": "MoE Provincial Schools Census (Batticaloa, 2020)"
   },
   {
@@ -127,6 +172,11 @@
     "has_grade_1": true,
     "gender": "Mixed",
     "medium": "2.Tamil",
+    "verified_location": {
+      "lat": 7.7432314,
+      "lng": 81.6928276,
+      "source": "OpenStreetMap relation 2943873"
+    },
     "source": "MoE Provincial Schools Census (Batticaloa, 2020)"
   },
   {
@@ -140,6 +190,11 @@
     "has_grade_1": true,
     "gender": "Girls",
     "medium": "2.Tamil",
+    "verified_location": {
+      "lat": 7.7093223,
+      "lng": 81.6942112,
+      "source": "OpenStreetMap way 232754824"
+    },
     "source": "MoE Provincial Schools Census (Batticaloa, 2020)"
   },
   {
@@ -153,6 +208,11 @@
     "has_grade_1": true,
     "gender": "Mixed",
     "medium": "2.Tamil",
+    "verified_location": {
+      "lat": 7.7161176,
+      "lng": 81.7006127,
+      "source": "Google Maps place listing: Arasadi Pillayar Kanista Vidyalayam"
+    },
     "source": "MoE Provincial Schools Census (Batticaloa, 2020)"
   },
   {
@@ -166,6 +226,11 @@
     "has_grade_1": true,
     "gender": "Mixed",
     "medium": "2.Tamil",
+    "verified_location": {
+      "lat": 7.7262009,
+      "lng": 81.6929935,
+      "source": "Google Maps place listing: Arunothaya Vidyalayam, Batticaloa"
+    },
     "source": "MoE Provincial Schools Census (Batticaloa, 2020)"
   },
   {
@@ -179,6 +244,11 @@
     "has_grade_1": true,
     "gender": "Girls",
     "medium": "2.Tamil",
+    "verified_location": {
+      "lat": 7.7058919,
+      "lng": 81.7130407,
+      "source": "OpenStreetMap way 235444071"
+    },
     "source": "MoE Provincial Schools Census (Batticaloa, 2020)"
   },
   {
@@ -190,8 +260,13 @@
     "type": "1AB",
     "year_span": "Grade 1-13",
     "has_grade_1": true,
-    "gender": "Mixed",
+    "gender": "Boys",
     "medium": "5.Tamil/English",
+    "verified_location": {
+      "lat": 7.7206144,
+      "lng": 81.6980109,
+      "source": "OpenStreetMap way 224986474"
+    },
     "source": "MoE Provincial Schools Census (Batticaloa, 2020)"
   },
   {
@@ -205,6 +280,11 @@
     "has_grade_1": true,
     "gender": "Mixed",
     "medium": "2.Tamil",
+    "verified_location": {
+      "lat": 7.7203328,
+      "lng": 81.6949722,
+      "source": "Google Maps place listing: Joseph Vaz Vidyalayam, Thandavanvely"
+    },
     "source": "MoE Provincial Schools Census (Batticaloa, 2020)"
   },
   {
@@ -218,6 +298,11 @@
     "has_grade_1": true,
     "gender": "Mixed",
     "medium": "2.Tamil",
+    "verified_location": {
+      "lat": 7.7185373,
+      "lng": 81.7128708,
+      "source": "OpenStreetMap way 220089238"
+    },
     "source": "MoE Provincial Schools Census (Batticaloa, 2020)"
   },
   {
@@ -231,6 +316,11 @@
     "has_grade_1": true,
     "gender": "Mixed",
     "medium": "2.Tamil",
+    "verified_location": {
+      "lat": 7.7094607,
+      "lng": 81.7151559,
+      "source": "OpenStreetMap way 232112147"
+    },
     "source": "MoE Provincial Schools Census (Batticaloa, 2020)"
   },
   {
@@ -244,6 +334,11 @@
     "has_grade_1": true,
     "gender": "Mixed",
     "medium": "2.Tamil",
+    "verified_location": {
+      "lat": 7.7112502,
+      "lng": 81.7100589,
+      "source": "Google Maps place listing: Kallady Vinayagar School"
+    },
     "source": "MoE Provincial Schools Census (Batticaloa, 2020)"
   },
   {
@@ -257,6 +352,11 @@
     "has_grade_1": true,
     "gender": "Mixed",
     "medium": "2.Tamil",
+    "verified_location": {
+      "lat": 7.7336574,
+      "lng": 81.6867099,
+      "source": "OpenStreetMap way 1158605064"
+    },
     "source": "MoE Provincial Schools Census (Batticaloa, 2020)"
   },
   {
@@ -270,6 +370,11 @@
     "has_grade_1": true,
     "gender": "Mixed",
     "medium": "2.Tamil",
+    "verified_location": {
+      "lat": 7.7240077,
+      "lng": 81.6979731,
+      "source": "OpenStreetMap way 467859948"
+    },
     "source": "MoE Provincial Schools Census (Batticaloa, 2020)"
   },
   {
@@ -283,6 +388,11 @@
     "has_grade_1": true,
     "gender": "Mixed",
     "medium": "2.Tamil",
+    "verified_location": {
+      "lat": 7.7403036,
+      "lng": 81.6685717,
+      "source": "OpenStreetMap way 232732536"
+    },
     "source": "MoE Provincial Schools Census (Batticaloa, 2020)"
   },
   {
@@ -296,6 +406,11 @@
     "has_grade_1": true,
     "gender": "Mixed",
     "medium": "2.Tamil",
+    "verified_location": {
+      "lat": 7.7458127,
+      "lng": 81.6851301,
+      "source": "OpenStreetMap way 231672920"
+    },
     "source": "MoE Provincial Schools Census (Batticaloa, 2020)"
   },
   {
@@ -309,6 +424,11 @@
     "has_grade_1": true,
     "gender": "Mixed",
     "medium": "2.Tamil",
+    "verified_location": {
+      "lat": 7.6891555,
+      "lng": 81.7198025,
+      "source": "Google Maps place listing: Manthandodai Bharathi Vidyalaya School, Manthandoda, Batticaloa"
+    },
     "source": "MoE Provincial Schools Census (Batticaloa, 2020)"
   },
   {
@@ -322,6 +442,11 @@
     "has_grade_1": true,
     "gender": "Mixed",
     "medium": "2.Tamil",
+    "verified_location": {
+      "lat": 7.6917526,
+      "lng": 81.7253762,
+      "source": "OpenStreetMap way 231894912"
+    },
     "source": "MoE Provincial Schools Census (Batticaloa, 2020)"
   },
   {
@@ -335,6 +460,11 @@
     "has_grade_1": true,
     "gender": "Mixed",
     "medium": "2.Tamil",
+    "verified_location": {
+      "lat": 7.7398243,
+      "lng": 81.7045012,
+      "source": "OpenStreetMap way 230176666"
+    },
     "source": "MoE Provincial Schools Census (Batticaloa, 2020)"
   },
   {
@@ -348,6 +478,11 @@
     "has_grade_1": true,
     "gender": "Mixed",
     "medium": "2.Tamil",
+    "verified_location": {
+      "lat": 7.7470896,
+      "lng": 81.6702047,
+      "source": "OpenStreetMap way 231896466"
+    },
     "source": "MoE Provincial Schools Census (Batticaloa, 2020)"
   },
   {
@@ -374,6 +509,11 @@
     "has_grade_1": true,
     "gender": "Mixed",
     "medium": "2.Tamil",
+    "verified_location": {
+      "lat": 7.6930447,
+      "lng": 81.7159525,
+      "source": "Google Maps place listing: Navatkudah Tharmaretnam Vidyalayam"
+    },
     "source": "MoE Provincial Schools Census (Batticaloa, 2020)"
   },
   {
@@ -387,6 +527,11 @@
     "has_grade_1": true,
     "gender": "Mixed",
     "medium": "2.Tamil",
+    "verified_location": {
+      "lat": 7.7527727,
+      "lng": 81.6828074,
+      "source": "Google Maps place listing: BT/Palameenmadu Vigneshwara Vidyalayam"
+    },
     "source": "MoE Provincial Schools Census (Batticaloa, 2020)"
   },
   {
@@ -400,6 +545,11 @@
     "has_grade_1": true,
     "gender": "Mixed",
     "medium": "2.Tamil",
+    "verified_location": {
+      "lat": 7.7318885,
+      "lng": 81.6687069,
+      "source": "OpenStreetMap way 1301846608"
+    },
     "source": "MoE Provincial Schools Census (Batticaloa, 2020)"
   },
   {
@@ -413,6 +563,11 @@
     "has_grade_1": true,
     "gender": "Mixed",
     "medium": "2.Tamil",
+    "verified_location": {
+      "lat": 7.7415032,
+      "lng": 81.6611523,
+      "source": "OpenStreetMap way 231889473"
+    },
     "source": "MoE Provincial Schools Census (Batticaloa, 2020)"
   },
   {
@@ -426,6 +581,11 @@
     "has_grade_1": true,
     "gender": "Mixed",
     "medium": "2.Tamil",
+    "verified_location": {
+      "lat": 7.7021954,
+      "lng": 81.6871627,
+      "source": "Google Maps place listing: Punitha Annammal Tamil Vidyalayam"
+    },
     "source": "MoE Provincial Schools Census (Batticaloa, 2020)"
   },
   {
@@ -439,6 +599,11 @@
     "has_grade_1": true,
     "gender": "Mixed",
     "medium": "2.Tamil",
+    "verified_location": {
+      "lat": 7.7255254,
+      "lng": 81.7120592,
+      "source": "OpenStreetMap way 220003038"
+    },
     "source": "MoE Provincial Schools Census (Batticaloa, 2020)"
   },
   {
@@ -452,6 +617,11 @@
     "has_grade_1": true,
     "gender": "Mixed",
     "medium": "2.Tamil",
+    "verified_location": {
+      "lat": 7.7024206,
+      "lng": 81.6809027,
+      "source": "Google Maps place listing: Puthur Vigneshwara Vidyalayam, Batticaloa"
+    },
     "source": "MoE Provincial Schools Census (Batticaloa, 2020)"
   },
   {
@@ -465,6 +635,11 @@
     "has_grade_1": true,
     "gender": "Mixed",
     "medium": "2.Tamil",
+    "verified_location": {
+      "lat": 7.7354426,
+      "lng": 81.6936661,
+      "source": "OpenStreetMap way 232000126"
+    },
     "source": "MoE Provincial Schools Census (Batticaloa, 2020)"
   },
   {
@@ -478,6 +653,11 @@
     "has_grade_1": true,
     "gender": "Mixed",
     "medium": "2.Tamil",
+    "verified_location": {
+      "lat": 7.7204506,
+      "lng": 81.704241,
+      "source": "OpenStreetMap way 223716511"
+    },
     "source": "MoE Provincial Schools Census (Batticaloa, 2020)"
   },
   {
@@ -491,6 +671,11 @@
     "has_grade_1": true,
     "gender": "Girls",
     "medium": "2.Tamil",
+    "verified_location": {
+      "lat": 7.7242594,
+      "lng": 81.7057418,
+      "source": "Google Maps place listing: St. Theresa's Girls Vidyalayam"
+    },
     "source": "MoE Provincial Schools Census (Batticaloa, 2020)"
   },
   {
@@ -504,6 +689,11 @@
     "has_grade_1": true,
     "gender": "Mixed",
     "medium": "2.Tamil",
+    "verified_location": {
+      "lat": 7.7531562,
+      "lng": 81.676857,
+      "source": "OpenStreetMap way 228784437"
+    },
     "source": "MoE Provincial Schools Census (Batticaloa, 2020)"
   },
   {
@@ -517,6 +707,11 @@
     "has_grade_1": true,
     "gender": "Mixed",
     "medium": "2.Tamil",
+    "verified_location": {
+      "lat": 7.7147208,
+      "lng": 81.6717813,
+      "source": "Google Maps place listing: Thirupperunthurai Sri Murugan Vidyalayam"
+    },
     "source": "MoE Provincial Schools Census (Batticaloa, 2020)"
   },
   {
@@ -530,6 +725,11 @@
     "has_grade_1": true,
     "gender": "Mixed",
     "medium": "2.Tamil",
+    "verified_location": {
+      "lat": 7.7320996,
+      "lng": 81.6785901,
+      "source": "OpenStreetMap way 220347442"
+    },
     "source": "MoE Provincial Schools Census (Batticaloa, 2020)"
   },
   {
@@ -543,6 +743,11 @@
     "has_grade_1": true,
     "gender": "Mixed",
     "medium": "2.Tamil",
+    "verified_location": {
+      "lat": 7.6978103,
+      "lng": 81.6728428,
+      "source": "Google Maps place listing: Valaiyiravu MMTMS"
+    },
     "source": "MoE Provincial Schools Census (Batticaloa, 2020)"
   },
   {
@@ -673,6 +878,11 @@
     "has_grade_1": true,
     "gender": "Mixed",
     "medium": "2.Tamil",
+    "verified_location": {
+      "lat": 7.6369731,
+      "lng": 81.7594727,
+      "source": "Google Maps place listing: Puthukkudiyiruppu Kannaki Maha Vidyalayam"
+    },
     "source": "MoE Provincial Schools Census (Batticaloa, 2020)"
   },
   {
@@ -738,6 +948,11 @@
     "has_grade_1": true,
     "gender": "Girls",
     "medium": "2.Tamil",
+    "verified_location": {
+      "lat": 7.7762034,
+      "lng": 81.6053809,
+      "source": "OpenStreetMap way 668412697"
+    },
     "source": "MoE Provincial Schools Census (Batticaloa, 2020)"
   },
   {
@@ -751,6 +966,11 @@
     "has_grade_1": true,
     "gender": "Mixed",
     "medium": "2.Tamil",
+    "verified_location": {
+      "lat": 7.7722757,
+      "lng": 81.605913,
+      "source": "OpenStreetMap way 668413163"
+    },
     "source": "MoE Provincial Schools Census (Batticaloa, 2020)"
   },
   {
@@ -764,6 +984,11 @@
     "has_grade_1": true,
     "gender": "Mixed",
     "medium": "2.Tamil",
+    "verified_location": {
+      "lat": 7.7860739,
+      "lng": 81.6151638,
+      "source": "Google Maps place listing: BT/BC/Basheer Segudawood Vidyalayam, Eravur"
+    },
     "source": "MoE Provincial Schools Census (Batticaloa, 2020)"
   },
   {
@@ -777,6 +1002,11 @@
     "has_grade_1": true,
     "gender": "Mixed",
     "medium": "2.Tamil",
+    "verified_location": {
+      "lat": 7.7725091,
+      "lng": 81.6024524,
+      "source": "Google Maps place listing: Dr. Ahamed Fareed Vidyalaya, Eravur"
+    },
     "source": "MoE Provincial Schools Census (Batticaloa, 2020)"
   },
   {
@@ -790,6 +1020,11 @@
     "has_grade_1": true,
     "gender": "Mixed",
     "medium": "2.Tamil",
+    "verified_location": {
+      "lat": 7.7746911,
+      "lng": 81.614108,
+      "source": "Google Maps place listing: Dr. Badi ud Din Mahmood Vidyalaya, Eravur"
+    },
     "source": "MoE Provincial Schools Census (Batticaloa, 2020)"
   },
   {
@@ -803,6 +1038,11 @@
     "has_grade_1": true,
     "gender": "Mixed",
     "medium": "2.Tamil",
+    "verified_location": {
+      "lat": 7.7838092,
+      "lng": 81.618987,
+      "source": "Google Maps place listing: BT/BC/Al-Ashraf Vidyalayam, Eravur"
+    },
     "source": "MoE Provincial Schools Census (Batticaloa, 2020)"
   },
   {
@@ -816,6 +1056,11 @@
     "has_grade_1": true,
     "gender": "Girls",
     "medium": "2.Tamil",
+    "verified_location": {
+      "lat": 7.7793786,
+      "lng": 81.609198,
+      "source": "OpenStreetMap way 667099084"
+    },
     "source": "MoE Provincial Schools Census (Batticaloa, 2020)"
   },
   {
@@ -829,6 +1074,11 @@
     "has_grade_1": true,
     "gender": "Mixed",
     "medium": "2.Tamil",
+    "verified_location": {
+      "lat": 7.7809936,
+      "lng": 81.604302,
+      "source": "OpenStreetMap way 668409316"
+    },
     "source": "MoE Provincial Schools Census (Batticaloa, 2020)"
   },
   {
@@ -842,6 +1092,11 @@
     "has_grade_1": true,
     "gender": "Mixed",
     "medium": "2.Tamil",
+    "verified_location": {
+      "lat": 7.7720767,
+      "lng": 81.6149155,
+      "source": "Google Maps place listing: Eravur Ameer Ali Vidyalaya"
+    },
     "source": "MoE Provincial Schools Census (Batticaloa, 2020)"
   },
   {
@@ -855,6 +1110,11 @@
     "has_grade_1": true,
     "gender": "Mixed",
     "medium": "2.Tamil",
+    "verified_location": {
+      "lat": 7.7884234,
+      "lng": 81.6096643,
+      "source": "Google Maps place listing: BT/BC/Abdul Kadhar Vidyalayam, Eravur"
+    },
     "source": "MoE Provincial Schools Census (Batticaloa, 2020)"
   },
   {
@@ -868,6 +1128,11 @@
     "has_grade_1": true,
     "gender": "Mixed",
     "medium": "2.Tamil",
+    "verified_location": {
+      "lat": 7.7895222,
+      "lng": 81.6054855,
+      "source": "OpenStreetMap way 483927914"
+    },
     "source": "MoE Provincial Schools Census (Batticaloa, 2020)"
   },
   {
@@ -881,6 +1146,11 @@
     "has_grade_1": true,
     "gender": "Mixed",
     "medium": "2.Tamil",
+    "verified_location": {
+      "lat": 7.7829629,
+      "lng": 81.6134616,
+      "source": "Google Maps place listing: Ilma Vidyalayam, Eravur"
+    },
     "source": "MoE Provincial Schools Census (Batticaloa, 2020)"
   },
   {
@@ -894,6 +1164,11 @@
     "has_grade_1": true,
     "gender": "Mixed",
     "medium": "2.Tamil",
+    "verified_location": {
+      "lat": 7.7959237,
+      "lng": 81.6135736,
+      "source": "Google Maps place listing: Al Aman Vidyalayam, Eravur"
+    },
     "source": "MoE Provincial Schools Census (Batticaloa, 2020)"
   },
   {
@@ -907,6 +1182,11 @@
     "has_grade_1": true,
     "gender": "Mixed",
     "medium": "2.Tamil",
+    "verified_location": {
+      "lat": 7.6603247,
+      "lng": 81.4868812,
+      "source": "Google Maps place listing: Rugam Subair Hajiyar Vidyalayam"
+    },
     "source": "MoE Provincial Schools Census (Batticaloa, 2020)"
   },
   {
@@ -920,6 +1200,11 @@
     "has_grade_1": true,
     "gender": "Mixed",
     "medium": "2.Tamil",
+    "verified_location": {
+      "lat": 7.7788591,
+      "lng": 81.6193003,
+      "source": "OpenStreetMap way 1279308328"
+    },
     "source": "MoE Provincial Schools Census (Batticaloa, 2020)"
   },
   {
@@ -1011,6 +1296,11 @@
     "has_grade_1": true,
     "gender": "Mixed",
     "medium": "2.Tamil",
+    "verified_location": {
+      "lat": 7.6858707,
+      "lng": 81.7230651,
+      "source": "Google Maps place listing: Husainiya Primary School, Jinnah Road, Manchanthoduwai"
+    },
     "source": "MoE Provincial Schools Census (Batticaloa, 2020)"
   },
   {
@@ -1193,6 +1483,11 @@
     "has_grade_1": true,
     "gender": "Mixed",
     "medium": "2.Tamil",
+    "verified_location": {
+      "lat": 7.6789374,
+      "lng": 81.7371532,
+      "source": "Google Maps place listing: Nooraniya School, Kattankudy 06"
+    },
     "source": "MoE Provincial Schools Census (Batticaloa, 2020)"
   },
   {
@@ -1245,6 +1540,11 @@
     "has_grade_1": true,
     "gender": "Mixed",
     "medium": "2.Tamil",
+    "verified_location": {
+      "lat": 7.7004858,
+      "lng": 81.7287979,
+      "source": "Google Maps place listing: Poonochchimunai Iqrah Vidyalaya"
+    },
     "source": "MoE Provincial Schools Census (Batticaloa, 2020)"
   },
   {
@@ -1765,6 +2065,11 @@
     "has_grade_1": true,
     "gender": "Mixed",
     "medium": "2.Tamil",
+    "verified_location": {
+      "lat": 7.5990226,
+      "lng": 81.7247013,
+      "source": "OpenStreetMap way 494071627"
+    },
     "source": "MoE Provincial Schools Census (Batticaloa, 2020)"
   },
   {
@@ -1778,6 +2083,11 @@
     "has_grade_1": true,
     "gender": "Mixed",
     "medium": "2.Tamil",
+    "verified_location": {
+      "lat": 7.530818,
+      "lng": 81.6356126,
+      "source": "OpenStreetMap way 494354947"
+    },
     "source": "MoE Provincial Schools Census (Batticaloa, 2020)"
   },
   {
@@ -1791,6 +2101,11 @@
     "has_grade_1": true,
     "gender": "Mixed",
     "medium": "2.Tamil",
+    "verified_location": {
+      "lat": 7.5900336,
+      "lng": 81.742723,
+      "source": "OpenStreetMap way 494066342"
+    },
     "source": "MoE Provincial Schools Census (Batticaloa, 2020)"
   },
   {
@@ -1804,6 +2119,11 @@
     "has_grade_1": true,
     "gender": "Mixed",
     "medium": "2.Tamil",
+    "verified_location": {
+      "lat": 7.5673689,
+      "lng": 81.7293911,
+      "source": "OpenStreetMap way 494588615"
+    },
     "source": "MoE Provincial Schools Census (Batticaloa, 2020)"
   },
   {
@@ -1817,6 +2137,11 @@
     "has_grade_1": true,
     "gender": "Mixed",
     "medium": "2.Tamil",
+    "verified_location": {
+      "lat": 7.6132256,
+      "lng": 81.7097052,
+      "source": "OpenStreetMap way 493626532"
+    },
     "source": "MoE Provincial Schools Census (Batticaloa, 2020)"
   },
   {
@@ -1830,6 +2155,11 @@
     "has_grade_1": true,
     "gender": "Mixed",
     "medium": "2.Tamil",
+    "verified_location": {
+      "lat": 7.5971858,
+      "lng": 81.6697252,
+      "source": "OpenStreetMap way 451606440"
+    },
     "source": "MoE Provincial Schools Census (Batticaloa, 2020)"
   },
   {
@@ -1856,6 +2186,11 @@
     "has_grade_1": true,
     "gender": "Mixed",
     "medium": "2.Tamil",
+    "verified_location": {
+      "lat": 7.6226088,
+      "lng": 81.7199626,
+      "source": "OpenStreetMap way 493618950"
+    },
     "source": "MoE Provincial Schools Census (Batticaloa, 2020)"
   },
   {
@@ -1869,6 +2204,11 @@
     "has_grade_1": true,
     "gender": "Mixed",
     "medium": "2.Tamil",
+    "verified_location": {
+      "lat": 7.5562214,
+      "lng": 81.6630359,
+      "source": "OpenStreetMap way 494070262"
+    },
     "source": "MoE Provincial Schools Census (Batticaloa, 2020)"
   },
   {
@@ -1895,6 +2235,11 @@
     "has_grade_1": true,
     "gender": "Mixed",
     "medium": "2.Tamil",
+    "verified_location": {
+      "lat": 7.6257832,
+      "lng": 81.7068506,
+      "source": "OpenStreetMap ways 494130613 and 494130614"
+    },
     "source": "MoE Provincial Schools Census (Batticaloa, 2020)"
   },
   {
@@ -1908,6 +2253,11 @@
     "has_grade_1": true,
     "gender": "Mixed",
     "medium": "2.Tamil",
+    "verified_location": {
+      "lat": 7.6255198,
+      "lng": 81.7118715,
+      "source": "OpenStreetMap way 493870302"
+    },
     "source": "MoE Provincial Schools Census (Batticaloa, 2020)"
   },
   {
@@ -1921,6 +2271,11 @@
     "has_grade_1": true,
     "gender": "Mixed",
     "medium": "2.Tamil",
+    "verified_location": {
+      "lat": 7.558771,
+      "lng": 81.6267597,
+      "source": "Google Maps place listing: BT/BW/Natpathuvaddai Vipulanda Vidyalayam, Thanthamalai"
+    },
     "source": "MoE Provincial Schools Census (Batticaloa, 2020)"
   },
   {
@@ -1934,6 +2289,11 @@
     "has_grade_1": true,
     "gender": "Mixed",
     "medium": "2.Tamil",
+    "verified_location": {
+      "lat": 7.6145846,
+      "lng": 81.7348862,
+      "source": "OpenStreetMap way 493841480"
+    },
     "source": "MoE Provincial Schools Census (Batticaloa, 2020)"
   },
   {
@@ -1947,6 +2307,11 @@
     "has_grade_1": true,
     "gender": "Mixed",
     "medium": "2.Tamil",
+    "verified_location": {
+      "lat": 7.5993842,
+      "lng": 81.7181801,
+      "source": "OpenStreetMap way 494066703"
+    },
     "source": "MoE Provincial Schools Census (Batticaloa, 2020)"
   },
   {
@@ -1960,6 +2325,11 @@
     "has_grade_1": true,
     "gender": "Mixed",
     "medium": "2.Tamil",
+    "verified_location": {
+      "lat": 7.6089821,
+      "lng": 81.7408463,
+      "source": "OpenStreetMap way 493825004"
+    },
     "source": "MoE Provincial Schools Census (Batticaloa, 2020)"
   },
   {
@@ -1973,6 +2343,11 @@
     "has_grade_1": true,
     "gender": "Mixed",
     "medium": "2.Tamil",
+    "verified_location": {
+      "lat": 7.5838275,
+      "lng": 81.722115,
+      "source": "OpenStreetMap way 494064102"
+    },
     "source": "MoE Provincial Schools Census (Batticaloa, 2020)"
   },
   {
@@ -2012,6 +2387,11 @@
     "has_grade_1": true,
     "gender": "Mixed",
     "medium": "2.Tamil",
+    "verified_location": {
+      "lat": 7.7128438,
+      "lng": 81.6442319,
+      "source": "Google Maps place listing: Eachchantheevu RKM School"
+    },
     "source": "MoE Provincial Schools Census (Batticaloa, 2020)"
   },
   {
@@ -2025,6 +2405,11 @@
     "has_grade_1": true,
     "gender": "Mixed",
     "medium": "2.Tamil",
+    "verified_location": {
+      "lat": 7.6482482,
+      "lng": 81.6269416,
+      "source": "Google Maps place listing: BT/BW/Irudducholaimadu Vishnu Vidyalaya, Kannankudha"
+    },
     "source": "MoE Provincial Schools Census (Batticaloa, 2020)"
   },
   {
@@ -2051,6 +2436,11 @@
     "has_grade_1": true,
     "gender": "Mixed",
     "medium": "2.Tamil",
+    "verified_location": {
+      "lat": 7.6194802,
+      "lng": 81.6781387,
+      "source": "Google Maps place listing: Kanchirankudha Kamatchi Vidyalayam, Kannankudha"
+    },
     "source": "MoE Provincial Schools Census (Batticaloa, 2020)"
   },
   {
@@ -2064,6 +2454,11 @@
     "has_grade_1": true,
     "gender": "Mixed",
     "medium": "2.Tamil",
+    "verified_location": {
+      "lat": 7.6801383,
+      "lng": 81.6780775,
+      "source": "Google Maps place listing: Kannankudah Kannaki Vidyalayam"
+    },
     "source": "MoE Provincial Schools Census (Batticaloa, 2020)"
   },
   {
@@ -2103,6 +2498,11 @@
     "has_grade_1": true,
     "gender": "Mixed",
     "medium": "2.Tamil",
+    "verified_location": {
+      "lat": 7.6674152,
+      "lng": 81.6873826,
+      "source": "Google Maps place listing: Karayakkanthivu Ganeshar Vidyalayam, Kannankudha"
+    },
     "source": "MoE Provincial Schools Census (Batticaloa, 2020)"
   },
   {
@@ -2116,6 +2516,11 @@
     "has_grade_1": true,
     "gender": "Mixed",
     "medium": "2.Tamil",
+    "verified_location": {
+      "lat": 7.6695088,
+      "lng": 81.6537513,
+      "source": "Google Maps place listing: Kayanmadu G.T.M School, Thanu Road"
+    },
     "source": "MoE Provincial Schools Census (Batticaloa, 2020)"
   },
   {
@@ -2129,6 +2534,11 @@
     "has_grade_1": true,
     "gender": "Mixed",
     "medium": "2.Tamil",
+    "verified_location": {
+      "lat": 7.637859,
+      "lng": 81.6803665,
+      "source": "Google Maps place listing: kothiyapulai school, JMQJ+44X (Kothtiyapulai area; census record is Kalaivani Vidyalayam)"
+    },
     "source": "MoE Provincial Schools Census (Batticaloa, 2020)"
   },
   {
@@ -2142,6 +2552,11 @@
     "has_grade_1": true,
     "gender": "Mixed",
     "medium": "2.Tamil",
+    "verified_location": {
+      "lat": 7.6765334,
+      "lng": 81.66211,
+      "source": "Google Maps place listing: Kurinchamunai G.T.M.S"
+    },
     "source": "MoE Provincial Schools Census (Batticaloa, 2020)"
   },
   {
@@ -2168,6 +2583,11 @@
     "has_grade_1": true,
     "gender": "Mixed",
     "medium": "2.Tamil",
+    "verified_location": {
+      "lat": 7.6687095,
+      "lng": 81.6776331,
+      "source": "Google Maps place listing: Mandapathadi G.T.M.S, Kannankudha"
+    },
     "source": "MoE Provincial Schools Census (Batticaloa, 2020)"
   },
   {
@@ -2181,6 +2601,11 @@
     "has_grade_1": true,
     "gender": "Mixed",
     "medium": "2.Tamil",
+    "verified_location": {
+      "lat": 7.6755525,
+      "lng": 81.5570825,
+      "source": "Google Maps place listing: Manipuram Vickneshwara Vidyalayam"
+    },
     "source": "MoE Provincial Schools Census (Batticaloa, 2020)"
   },
   {
@@ -2194,6 +2619,11 @@
     "has_grade_1": true,
     "gender": "Mixed",
     "medium": "2.Tamil",
+    "verified_location": {
+      "lat": 7.7052375,
+      "lng": 81.6470469,
+      "source": "Google Maps place listing: Mankikaddu G.T.M.S, Navatkadu Road"
+    },
     "source": "MoE Provincial Schools Census (Batticaloa, 2020)"
   },
   {
@@ -2220,6 +2650,11 @@
     "has_grade_1": true,
     "gender": "Mixed",
     "medium": "2.Tamil",
+    "verified_location": {
+      "lat": 7.7237827,
+      "lng": 81.5772795,
+      "source": "Google Maps place listing: Naripullthottam Nadeswara Tamil School, Ayithiyamalai"
+    },
     "source": "MoE Provincial Schools Census (Batticaloa, 2020)"
   },
   {
@@ -2233,6 +2668,11 @@
     "has_grade_1": true,
     "gender": "Mixed",
     "medium": "2.Tamil",
+    "verified_location": {
+      "lat": 7.7172472,
+      "lng": 81.6379846,
+      "source": "Google Maps place listing: Navatkadu kanisra vidyalaya, PJ8Q+R6W"
+    },
     "source": "MoE Provincial Schools Census (Batticaloa, 2020)"
   },
   {
@@ -2259,6 +2699,11 @@
     "has_grade_1": true,
     "gender": "Mixed",
     "medium": "2.Tamil",
+    "verified_location": {
+      "lat": 7.5927332,
+      "lng": 81.6167862,
+      "source": "Google Maps place listing: Panchenai Pari Vidyalayam"
+    },
     "source": "MoE Provincial Schools Census (Batticaloa, 2020)"
   },
   {
@@ -2272,6 +2717,11 @@
     "has_grade_1": true,
     "gender": "Mixed",
     "medium": "2.Tamil",
+    "verified_location": {
+      "lat": 7.6310395,
+      "lng": 81.593563,
+      "source": "Google Maps place listing: BT/BW/Pavatkodichenai Vinayagar Vidyalayam"
+    },
     "source": "MoE Provincial Schools Census (Batticaloa, 2020)"
   },
   {
@@ -2285,6 +2735,11 @@
     "has_grade_1": true,
     "gender": "Mixed",
     "medium": "2.Tamil",
+    "verified_location": {
+      "lat": 7.6557366,
+      "lng": 81.663637,
+      "source": "Google Maps place listing: Thandiyady G.T.M School, Puthumandapathady"
+    },
     "source": "MoE Provincial Schools Census (Batticaloa, 2020)"
   },
   {
@@ -2298,6 +2753,11 @@
     "has_grade_1": true,
     "gender": "Mixed",
     "medium": "2.Tamil",
+    "verified_location": {
+      "lat": 7.6427191,
+      "lng": 81.5571381,
+      "source": "Google Maps place listing: BT/Unnichchai 6th Mile Post Government Tamil Mixed School"
+    },
     "source": "MoE Provincial Schools Census (Batticaloa, 2020)"
   },
   {
@@ -2311,6 +2771,11 @@
     "has_grade_1": true,
     "gender": "Mixed",
     "medium": "2.Tamil",
+    "verified_location": {
+      "lat": 7.62435,
+      "lng": 81.552675,
+      "source": "Google Maps place listing: Unnichchai 8th Mile Post G.M.T. School"
+    },
     "source": "MoE Provincial Schools Census (Batticaloa, 2020)"
   },
   {
@@ -2324,6 +2789,11 @@
     "has_grade_1": true,
     "gender": "Mixed",
     "medium": "2.Tamil",
+    "verified_location": {
+      "lat": 7.6968069,
+      "lng": 81.6540559,
+      "source": "Google Maps place listing: Vavunathivu Parameswara Vidyalayam, Vavunatheevu"
+    },
     "source": "MoE Provincial Schools Census (Batticaloa, 2020)"
   },
   {
@@ -2337,6 +2807,11 @@
     "has_grade_1": true,
     "gender": "Mixed",
     "medium": "2.Tamil",
+    "verified_location": {
+      "lat": 7.7177102,
+      "lng": 81.6168852,
+      "source": "Google Maps place listing: Vilavattavan Vinayagar Vidyalayam"
+    },
     "source": "MoE Provincial Schools Census (Batticaloa, 2020)"
   },
   {
@@ -2350,6 +2825,11 @@
     "has_grade_1": true,
     "gender": "Mixed",
     "medium": "2.Tamil",
+    "verified_location": {
+      "lat": 7.7866528,
+      "lng": 81.5907222,
+      "source": "OpenStreetMap way 455043102"
+    },
     "source": "MoE Provincial Schools Census (Batticaloa, 2020)"
   },
   {
@@ -2363,6 +2843,11 @@
     "has_grade_1": true,
     "gender": "Mixed",
     "medium": "2.Tamil",
+    "verified_location": {
+      "lat": 7.787782,
+      "lng": 81.5991444,
+      "source": "OpenStreetMap way 483387429"
+    },
     "source": "MoE Provincial Schools Census (Batticaloa, 2020)"
   },
   {
@@ -2376,6 +2861,11 @@
     "has_grade_1": true,
     "gender": "Mixed",
     "medium": "2.Tamil",
+    "verified_location": {
+      "lat": 7.7627189,
+      "lng": 81.4792294,
+      "source": "OpenStreetMap way 483183805"
+    },
     "source": "MoE Provincial Schools Census (Batticaloa, 2020)"
   },
   {
@@ -2389,6 +2879,11 @@
     "has_grade_1": true,
     "gender": "Mixed",
     "medium": "2.Tamil",
+    "verified_location": {
+      "lat": 7.7788019,
+      "lng": 81.5169809,
+      "source": "OpenStreetMap way 483195140"
+    },
     "source": "MoE Provincial Schools Census (Batticaloa, 2020)"
   },
   {
@@ -2415,6 +2910,11 @@
     "has_grade_1": true,
     "gender": "Mixed",
     "medium": "2.Tamil",
+    "verified_location": {
+      "lat": 7.7884227,
+      "lng": 81.5858118,
+      "source": "OpenStreetMap way 483154469"
+    },
     "source": "MoE Provincial Schools Census (Batticaloa, 2020)"
   },
   {
@@ -2428,6 +2928,11 @@
     "has_grade_1": true,
     "gender": "Mixed",
     "medium": "2.Tamil",
+    "verified_location": {
+      "lat": 7.7767443,
+      "lng": 81.5936694,
+      "source": "OpenStreetMap way 470125209"
+    },
     "source": "MoE Provincial Schools Census (Batticaloa, 2020)"
   },
   {
@@ -2493,6 +2998,11 @@
     "has_grade_1": true,
     "gender": "Mixed",
     "medium": "2.Tamil",
+    "verified_location": {
+      "lat": 7.7912505,
+      "lng": 81.464872,
+      "source": "OpenStreetMap way 483888265"
+    },
     "source": "MoE Provincial Schools Census (Batticaloa, 2020)"
   },
   {
@@ -2532,6 +3042,11 @@
     "has_grade_1": true,
     "gender": "Mixed",
     "medium": "2.Tamil",
+    "verified_location": {
+      "lat": 7.8206594,
+      "lng": 81.5577723,
+      "source": "OpenStreetMap way 483195677"
+    },
     "source": "MoE Provincial Schools Census (Batticaloa, 2020)"
   },
   {
@@ -2545,6 +3060,11 @@
     "has_grade_1": true,
     "gender": "Mixed",
     "medium": "2.Tamil",
+    "verified_location": {
+      "lat": 7.8253566,
+      "lng": 81.5539889,
+      "source": "OpenStreetMap way 488171238"
+    },
     "source": "MoE Provincial Schools Census (Batticaloa, 2020)"
   },
   {
@@ -2935,6 +3455,11 @@
     "has_grade_1": true,
     "gender": "Mixed",
     "medium": "2.Tamil",
+    "verified_location": {
+      "lat": 7.9189419,
+      "lng": 81.5351238,
+      "source": "Google Maps place listing: BT/Puthukkudiyiruppu Vani Vidyalayam"
+    },
     "source": "MoE Provincial Schools Census (Batticaloa, 2020)"
   },
   {
@@ -4144,6 +4669,29 @@
     "has_grade_1": true,
     "gender": "Girls",
     "medium": "Tamil/English",
-    "source": "manually added - National School, outside MoE Provincial census scope; needs independent verification"
+    "verified_location": {
+      "lat": 7.7122739,
+      "lng": 81.698622,
+      "source": "OpenStreetMap way 220862782"
+    },
+    "source": "manually added - National School, outside MoE Provincial census scope; school metadata needs independent verification"
+  },
+  {
+    "seq": null,
+    "name": "ALIGHAR CENTRAL COLLEGE",
+    "address": "Main Street, Eravur 03A",
+    "zone": "Batticaloa Central",
+    "education_division": "Central Eravur Town",
+    "type": "1AB",
+    "year_span": "Grade 1-13",
+    "has_grade_1": true,
+    "gender": "Mixed",
+    "medium": "Tamil/English",
+    "verified_location": {
+      "lat": 7.7777595,
+      "lng": 81.6036397,
+      "source": "Google Maps place listing: Alighar Central college (N/S), Eravur; Batticaloa Central Zone census no. 14081"
+    },
+    "source": "Batticaloa Central Zone official school particulars; National School outside MoE Provincial census scope"
   }
 ]

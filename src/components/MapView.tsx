@@ -260,13 +260,13 @@ export default function MapView({
 
         {/* Viewport manager */}
         <MapBoundsUpdater
-          center={ST_CECILIA_REFERENCE}
+          center={homeLocation}
           radius={circleRadiusMeters}
         />
 
-        {/* Circle centered on St. Cecilia's and scaled to the applicant distance. */}
+        {/* Circle centered on the selected applicant location; St. Cecilia's is on the edge. */}
         <Circle
-          center={[ST_CECILIA_REFERENCE.lat, ST_CECILIA_REFERENCE.lng]}
+          center={[homeLocation.lat, homeLocation.lng]}
           radius={circleRadiusMeters}
           pathOptions={{
             color: THEME.primaryDark,
@@ -284,7 +284,7 @@ export default function MapView({
           <Popup>
             <div className="text-center">
               <strong className="text-sm text-red-900">St. Cecilia&rsquo;s Girls&rsquo; College</strong>
-              <p className="text-xs text-slate-600 mt-1">{t('referenceCircleCenter')}</p>
+              <p className="text-xs text-slate-600 mt-1">Circle edge at the configured radius</p>
             </div>
           </Popup>
         </Marker>

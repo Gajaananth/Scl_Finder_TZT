@@ -8,7 +8,27 @@ async function main() {
   const nativeFetch = globalThis.fetch;
   // 1. Load data
   const data = JSON.parse(readFileSync('./data/schools.json', 'utf8'));
+  const sourceSchools = JSON.parse(readFileSync('./scripts/schools-source.json', 'utf8'));
   console.log('1. Total schools in data:', data.length);
+  const verifiedLocationMismatches = sourceSchools
+    .filter((school: any) => school.verified_location)
+    .filter((school: any) => {
+      const appSchool = data.find((entry: any) => entry.name === school.name);
+      return (
+        !appSchool ||
+        appSchool.isApproximate ||
+        appSchool.lat !== school.verified_location.lat ||
+        appSchool.lng !== school.verified_location.lng
+      );
+    });
+  assert.deepEqual(
+    verifiedLocationMismatches,
+    [],
+    'Every source-verified location must match a precise bundled school pin'
+  );
+  console.log(
+    `1a. ${sourceSchools.filter((school: any) => school.verified_location).length} verified source locations match precise app pins`
+  );
 
   // 2. Verify key schools are present
   const hindu = data.find((s: any) => s.name === 'HINDU COLLEGE');
@@ -22,6 +42,17 @@ async function main() {
   const stcecilia = data.find((s: any) => s.id === 'sch-001');
   assert.ok(stcecilia, 'sch-001 should exist');
   console.log('4. sch-001:', stcecilia.name);
+
+  const alighar = data.find((s: any) => s.name === 'ALIGHAR CENTRAL COLLEGE');
+  assert.ok(alighar, 'Alighar Central College should be present');
+  assert.equal(alighar.gender, 'Mixed', 'Alighar Central College is co-educational');
+  assert.equal(alighar.isApproximate, false, 'Alighar Central College should use its verified map pin');
+  assert.deepEqual(
+    { lat: alighar.lat, lng: alighar.lng },
+    { lat: 7.7777595, lng: 81.6036397 },
+    'Alighar Central College should match its Eravur map listing'
+  );
+  console.log('4a. Alighar Central College included with its verified Eravur location');
 
   // 3. Mock fetch to return our full school list
   globalThis.fetch = async () => new Response(JSON.stringify(data), { status: 200 });
@@ -38,6 +69,10 @@ async function main() {
     'Precisely mapped Vincent Girls High School should appear inside the 1200m circle'
   );
   assert.ok(result.schools.every((school: any) => !school.isApproximate), 'Approximate locations should not be shown');
+  assert.ok(
+    result.schools.every((school: any) => school.gender === 'Girls' || school.gender === 'Mixed'),
+    'Only girls and mixed schools should appear in results'
+  );
   assert.ok(
     result.schools.every((school: any) =>
       school.id === 'sch-001' ||
@@ -67,11 +102,11 @@ async function main() {
   const batticaloaResult = await fetchSchools(ST_CECILIA_REFERENCE, batticaloaRadius);
   assert.deepEqual(
     batticaloaResult.schools.map((school: any) => school.id),
-    ['sch-001', 'school-319'],
+    ['sch-001', 'school-014', 'school-015', 'school-319'],
     'At the Batticaloa fallback radius, include only precisely mapped schools actually inside the circle'
   );
   console.log(
-    `7. Batticaloa fallback radius ${Math.round(batticaloaRadius)}m shows St. Cecilia's and nearby Vincent Girls' High School`
+    `7. Batticaloa fallback radius ${Math.round(batticaloaRadius)}m shows St. Cecilia's, Anaipanthi Hindu Ladies, Arasady Pillayar Kanishta, and Vincent Girls' High School`
   );
 
   // 5. Verify no duplicates between curated and OSM
@@ -117,7 +152,23 @@ async function main() {
     { amenity: 'school', 'operator:type': 'public' },
     'Test Girls School'
   );
-  assert.equal(eligible, true, 'Mapped schools should not require gender or grade metadata');
+  assert.equal(eligible, true, 'Government girls schools should be eligible without gender tags');
+  assert.equal(
+    isEligibleGovernmentSchool(
+      { amenity: 'school', 'operator:type': 'government' },
+      'Government Mixed School'
+    ),
+    true,
+    'Government mixed schools should be eligible without gender tags'
+  );
+  assert.equal(
+    isEligibleGovernmentSchool(
+      { amenity: 'school', 'operator:type': 'government' },
+      'Unclassified Government School'
+    ),
+    false,
+    'Government schools with unknown gender must not be included'
+  );
   assert.equal(
     isEligibleGovernmentSchool({ amenity: 'school' }, 'Kallady Mugaththuwaram Vipulanantha Viddiyalam'),
     true,
@@ -137,6 +188,19 @@ async function main() {
     isEligibleGovernmentSchool({ amenity: 'school' }, 'Unspecified School'),
     false,
     'Unclassified schools without evidence of government ownership must be excluded'
+  );
+  assert.equal(
+    isEligibleGovernmentSchool(
+      { amenity: 'school', source: 'https://moe.gov.lk', gender: 'mixed' },
+      'Kudiyiruppu Kalaimagal Maha Vidyalayam'
+    ),
+    true,
+    'Schools mapped from the Ministry of Education source should be included'
+  );
+  assert.equal(
+    isEligibleGovernmentSchool({ amenity: 'school' }, 'BT/Kokkaddicholai R.K.M.V'),
+    true,
+    'Kokkaddicholai R.K.M.V should resolve to its MoE census record'
   );
   assert.equal(
     isEligibleGovernmentSchool(
@@ -370,12 +434,12 @@ async function main() {
     { type: 'way', id: 11, center: { lat: 7.7185, lon: 81.7128 }, tags: { amenity: 'school', name: 'Kallady Mugaththuwaram Vipulanantha Viddiyalam' } },
     { type: 'way', id: 13, center: { lat: 7.7062, lon: 81.7151 }, tags: { amenity: 'school', name: 'Shivananda Vidyalaya', 'operator:type': 'public' } },
     { type: 'way', id: 14, center: { lat: 7.7263, lon: 81.693 }, tags: { amenity: 'school', name: 'Zahira Vidyalaya', 'operator:type': 'public' } },
-    { type: 'way', id: 15, center: { lat: 7.7146, lon: 81.6967 }, tags: { amenity: 'school', name: 'Unclassified Community School', 'operator:type': 'public' } },
+    { type: 'way', id: 15, center: { lat: 7.7146, lon: 81.6967 }, tags: { amenity: 'school', name: 'Unclassified Community School', gender: 'mixed', 'operator:type': 'public' } },
     { type: 'way', id: 16, center: { lat: 7.7147, lon: 81.6968 }, tags: { amenity: 'school', name: 'Unknown International School', 'operator:type': 'private' } },
     { type: 'way', id: 17, center: { lat: 7.7148, lon: 81.6969 }, tags: { amenity: 'school', name: 'Nursery School', 'operator:type': 'public' } },
     { type: 'way', id: 18, center: { lat: 7.7149, lon: 81.697 }, tags: { amenity: 'school', name: 'Grade Two School', grades: '2-13', 'operator:type': 'public' } },
     { type: 'way', id: 19, center: { lat: 7.7212, lon: 81.6962 }, tags: { amenity: 'school', name: 'School Outside Circle', 'operator:type': 'public' } },
-    { type: 'way', id: 20, center: { lat: 8.15, lon: 81.6962 }, tags: { amenity: 'school', name: 'Distant Community School', 'operator:type': 'public' } },
+    { type: 'way', id: 20, center: { lat: 8.15, lon: 81.6962 }, tags: { amenity: 'school', name: 'Distant Community School', gender: 'mixed', 'operator:type': 'public' } },
     { type: 'way', id: 21, center: { lat: 8.62, lon: 81.6962 }, tags: { amenity: 'school', name: 'School Outside 100 km Circle', 'operator:type': 'public' } },
     { type: 'way', id: 22, center: { lat: 7.715, lon: 81.697 }, tags: { amenity: 'school', name: 'Batticaloa Tuition Center' } },
     { type: 'way', id: 23, center: { lat: 7.7151, lon: 81.6971 }, tags: { amenity: 'school', name: 'Youth Club' } },
@@ -411,12 +475,10 @@ async function main() {
       'Girls/mixed reconciliation must still exclude named boys schools'
     );
     assert.ok(
-      liveResult.schools.some((school) => school.name === 'Shivananda Vidyalaya' && school.hasGrade1 === undefined),
-      'Live schools with unknown gender and grade should be included without invented metadata'
-    );
-    assert.ok(
-      liveResult.schools.some((school) => school.name === 'Zahira Vidyalaya' && school.gender === undefined),
-      'Live schools with no gender metadata should remain in the results'
+      !liveResult.schools.some((school) =>
+        school.name === 'Shivananda Vidyalaya' || school.name === 'Zahira Vidyalaya'
+      ),
+      'Live schools with unknown gender must be excluded'
     );
     assert.ok(
       !liveResult.schools.some((school) =>
@@ -450,7 +512,7 @@ async function main() {
       ['osm-way-15', 'sch-001', 'school-014', 'school-319'],
       'At a 750m St. Cecilia circle, include verified government schools and exclude private schools and schools outside its exact boundary'
     );
-    console.log('16. Mapped schools inside the unchanged 750m circle are included, including unknowns');
+    console.log('16. Verified girls and mixed schools inside the unchanged 750m circle are included');
 
     const hundredKmResult = await fetchSchools(ST_CECILIA_REFERENCE, 100000);
     assert.equal(requestedLiveRadius, 100000, 'The live API must receive the full home-derived 100 km radius');

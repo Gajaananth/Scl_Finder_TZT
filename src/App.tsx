@@ -44,7 +44,7 @@ export default function App() {
       setHomeAddress(addressText || `${location.lat.toFixed(4)}°N, ${location.lng.toFixed(4)}°E`);
 
       try {
-        const fetchResult = await fetchSchools(ST_CECILIA_REFERENCE, circleRadiusMeters);
+        const fetchResult = await fetchSchools(location, circleRadiusMeters);
         setSourceStatus(fetchResult);
         if (!fetchResult.curatedListOk) {
           setSchools([]);
@@ -62,14 +62,10 @@ export default function App() {
               lat: s.lat,
               lng: s.lng,
             });
-            const distanceFromCecilia = computeStraightLineDistance(ST_CECILIA_REFERENCE, {
-              lat: s.lat,
-              lng: s.lng,
-            });
             return {
               ...s,
               straightLineDistance: distanceFromApplicant,
-              withinRadius: distanceFromCecilia <= circleRadiusMeters,
+              withinRadius: distanceFromApplicant <= circleRadiusMeters,
               distanceBand: getDistanceBand(distanceFromApplicant, language),
             };
           })
@@ -345,7 +341,7 @@ export default function App() {
               {/* Reference circle pill */}
               <div className="inline-flex items-center gap-2 px-3 py-1.5 rounded-full bg-brand-light border border-brand/20 text-brand-dark text-xs font-semibold shadow-xs">
                 <span>🏛️</span>
-                <span>St. Cecilia&rsquo;s Reference Circle</span>
+                <span>Applicant-Centered Reference Circle</span>
               </div>
 
               <h2 className="text-3xl sm:text-4xl md:text-5xl font-extrabold text-slate-900 tracking-tight">
@@ -370,7 +366,7 @@ export default function App() {
                 </div>
                 <h3 className="font-bold text-slate-900 text-sm">Reference Circle</h3>
                 <p className="text-xs text-slate-500 leading-relaxed">
-                  Centered on St. Cecilia&rsquo;s, with a radius equal to the straight-line distance from the applicant&rsquo;s address.
+                  Centered on the applicant&rsquo;s address, with St. Cecilia&rsquo;s on the circle edge.
                 </p>
               </div>
 
@@ -412,7 +408,7 @@ export default function App() {
                   <span className="font-bold text-brand">
                     {formatDistance(referenceCircleRadiusMeters)}
                   </span>
-                  <span className="text-slate-500">from St. Cecilia&rsquo;s to the applicant address</span>
+                  <span className="text-slate-500">from applicant address to St. Cecilia&rsquo;s (edge)</span>
                 </div>
 
                 {/* Filters, Print and CSV Actions */}
@@ -565,7 +561,7 @@ export default function App() {
                   <span className="text-slate-800">{homeAddress || 'Selected on map'}</span>
                 </div>
                 <div className="mt-1.5">
-                  <span className="font-bold text-slate-900">Reference Circle Radius (from St. Cecilia&rsquo;s to applicant):</span>{' '}
+                  <span className="font-bold text-slate-900">Reference Circle Radius (applicant to St. Cecilia&rsquo;s edge):</span>{' '}
                   <span className="text-slate-800">{formatDistance(referenceCircleRadiusMeters)}</span>
                 </div>
               </div>

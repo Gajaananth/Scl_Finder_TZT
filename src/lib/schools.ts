@@ -5,7 +5,7 @@ import { computeStraightLineDistance } from './distance';
 const API_URL = '/api/schools';
 const bundledSchoolList = bundledSchools as School[];
 
-export const ST_CECILIA_REFERENCE: Coordinates = { lat: 7.714102, lng: 81.6962228 };
+export const ST_CECILIA_REFERENCE: Coordinates = { lat: 7.71171, lng: 81.6947487 };
 
 async function fetchWithTimeout(
   input: RequestInfo | URL,
@@ -110,6 +110,10 @@ const KNOWN_OSM_SCHOOL_ALIASES = [
   {
     pattern: /\burani saraswathi vidyalaya\b/i,
     censusName: 'URANI SARASWATHY VIDYALAYAM PERIYA URANY',
+  },
+  {
+    pattern: /\bkokkaddicholai\s+r\.?\s*k\.?\s*m\.?\s*v\.?\b/i,
+    censusName: 'KOKKADDICHCHOLAI R.K.M VIDYALAYAM',
   },
   {
     pattern: /\bmamangeswarar school\b/i,
@@ -248,6 +252,8 @@ function hasGovernmentSchoolEvidence(
   ].filter(Boolean).join(' ').toLowerCase().replace(/[-_]+/g, ' ');
 
   if (/\b(private|independent|non government)\b/.test(ownership)) return false;
+  const officialSource = [tags.source, tags['source:website']].filter(Boolean).join(' ');
+  if (/\bmoe\.gov\.lk\b/i.test(officialSource)) return true;
   return (
     governmentValue === 'yes' ||
     /\b(government|public|state|provincial|municipal|local authority|ministry of education|department of education)\b/.test(ownership)
@@ -303,6 +309,7 @@ function inferHasGradeOne(
 
 function isEligibleCuratedSchool(school: School): boolean {
   if (school.isApproximate) return false;
+  if (school.gender !== 'Girls' && school.gender !== 'Mixed') return false;
   if (isConfirmedBoysOnly({}, school.name, school)) return false;
   if (hasNoGradeOneEvidence({}, school.name, school)) return false;
   const source = school.source?.toLowerCase() || '';
@@ -331,6 +338,8 @@ export function isEligibleGovernmentSchool(
   if (!hasGovernmentSchoolEvidence(tags, schoolMetadata)) return false;
   if (isConfirmedBoysOnly(tags, combined, schoolMetadata)) return false;
   if (hasNoGradeOneEvidence(tags, combined, schoolMetadata)) return false;
+  const gender = inferSchoolGender(tags, combined, schoolMetadata);
+  if (gender !== 'Girls' && gender !== 'Mixed') return false;
 
   const hasSchoolTag = tags.amenity === 'school' || tags.education === 'school' || tags.school === 'yes';
   const hasSchoolName = /\b(school|college|vidyalaya|vidyalayam|vidyalaya|maha\s+vidyalaya)\b/i.test(rawName);
@@ -517,7 +526,7 @@ export async function fetchSchools(
     schoolsMap.set('sch-001', {
       id: 'sch-001',
       name: "St. Cecilia's Girls' College",
-      address: "St. Anthony's Street, Puliyanthivu, Batticaloa, Sri Lanka",
+      address: 'PM6V+MVQ, Mahilady Rd, Batticaloa, Sri Lanka',
       ...ST_CECILIA_REFERENCE,
       medium: ['Tamil', 'English'],
       type: '1AB',
